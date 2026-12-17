@@ -1,0 +1,51 @@
+/* Juki Design System: tokens used by this page */
+:root {
+  --juki-50: #f1f6fb;
+  --juki-100: #e0ecf6;
+  --juki-200: #bcd6ec;
+  --juki-400: #5e95c7;
+  --juki-500: #3f78b0;
+  --juki-600: #305f93;
+  --juki-800: #223e5d;
+
+  --butter-50: #fdf8ec;
+  --butter-200: #f6dc8c;
+  --butter-500: #d39322;
+
+  --neutral-0: #ffffff;
+  --neutral-50: #faf8f5;
+  --neutral-100: #f3f0ea;
+  --neutral-200: #e7e2d9;
+  --neutral-500: #7a7466;
+  --neutral-600: #56524a;
+  --neutral-900: #1a1917;
+
+  --color-success: #4f9a6a;
+  --color-success-soft: #e6efe3;
+  --color-success-ink: #2f6243;
+  --color-warning: #d39322;
+  --color-warning-soft: #faedc7;
+  --color-warning-ink: #7a5208;
+
+  --bg: var(--neutral-50);
+  --surface: var(--neutral-0);
+  --surface-soft: var(--neutral-100);
+  --fg-1: var(--neutral-900);
+  --fg-2: var(--neutral-600);
+  --fg-3: var(--neutral-500);
+  --border-soft: var(--neutral-200);
+
+  --font-sans: 'Nunito', ui-rounded, -apple-system, 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --shadow-xs: 0 1px 2px rgba(34, 62, 93, 0.06);
+  --shadow-lg: 0 14px 30px rgba(34, 62, 93, 0.10), 0 4px 8px rgba(34, 62, 93, 0.05);
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-base: 200ms;
+}
